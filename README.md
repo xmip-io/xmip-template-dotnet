@@ -9,7 +9,7 @@ the command line is Rust, on the runtime's traits (amendments 2026-10-12 and
 2026-11-17), and starts from the Rust template.
 
 For a Rust module — a capability, a foundation type, a transport — use
-[xmip-template-rust](https://github.com/IlleNilsson/xmip-template-rust)
+[xmip-template-rust](https://github.com/xmip-io/xmip-template-rust)
 instead.
 
 A repository generated from this template has independent history. Later
@@ -21,12 +21,12 @@ template changes do not automatically rewrite generated repositories.
 and no Xmip Rust crate.**
 
 The binding over the normative C header exists once, `dotnet/Xmip.Abi` in
-[xmip-core-abi](https://github.com/IlleNilsson/xmip-core-abi) (ADR-0014,
+[xmip-core-abi](https://github.com/xmip-io/xmip-core-abi) (ADR-0014,
 amendment of 2026-09-09), and what every .NET surface builds on it — the
 Operate model that calls the runtime, the operator surface, the scope tree,
 runtime discovery, the English, the TOML reader — is `dotnet/Xmip.Operate`
 and `dotnet/Xmip.Surface` in
-[xmip-core-operate](https://github.com/IlleNilsson/xmip-core-operate)
+[xmip-core-operate](https://github.com/xmip-io/xmip-core-operate)
 (ADR-0052, amendment 2026-11-16). A surface is a thin face over those. It
 declares no struct of the header's own, loads no library itself and turns on
 no `unsafe`; a surface that did would be a second binding, which is the drift
@@ -46,7 +46,7 @@ So a surface repository builds inside the estate, where `xgit` builds it; that
 is the one place "each repository builds on its own" does not hold, and
 ADR-0014 records it rather than leaving it to be discovered.
 
-[xmip-core-gui](https://github.com/IlleNilsson/xmip-core-gui) is the worked
+[xmip-core-gui](https://github.com/xmip-io/xmip-core-gui) is the worked
 example: components and pages over `Xmip.Surface`, linking nothing.
 
 ## Before implementation
@@ -73,11 +73,11 @@ itself.
 
 Repository-specific licensing remains explicit in [LICENSE](LICENSE).
 Contribution, security, support, issue and pull-request defaults are inherited
-from [IlleNilsson/.github](https://github.com/IlleNilsson/.github) when they are
+from [xmip-io/.github](https://github.com/xmip-io/.github) when they are
 not overridden locally.
 
 ## Verification
 
 The included workflow is manual-only and calls the versioned shared workflow at
-`IlleNilsson/.github@v1`. It does not run on pushes, pull requests or a
+`xmip-io/.github@v1`. It does not run on pushes, pull requests or a
 schedule.

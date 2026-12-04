@@ -36,9 +36,9 @@ own.
 ## Reaching Xmip
 
 Through `Xmip.Abi` in
-[xmip-core-abi](https://github.com/IlleNilsson/xmip-core-abi) and
+[xmip-core-abi](https://github.com/xmip-io/xmip-core-abi) and
 `Xmip.Surface` in
-[xmip-core-operate](https://github.com/IlleNilsson/xmip-core-operate),
+[xmip-core-operate](https://github.com/xmip-io/xmip-core-operate),
 referenced by project path inside the composed estate, and through nothing
 else. No `PackageReference` to an Xmip package, no binding of the header's
 own, no `unsafe`, and no Rust. The `.csproj` carries the two references
