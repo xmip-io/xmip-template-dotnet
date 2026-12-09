@@ -1,7 +1,7 @@
 # Xmip repository template — .NET 11
 
 This repository is the starter snapshot for a .NET 11 Xmip repository. It is not
-an Xmip runtime capability.
+a Xmip runtime capability.
 
 Use it for a .NET surface a person touches: the PowerShell module, the
 desktop graphical user interface (GUI) in .NET Multi-platform App UI

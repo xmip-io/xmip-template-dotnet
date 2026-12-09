@@ -42,7 +42,7 @@ Through `Xmip.Abi` in
 `Xmip.Surface` in
 [xmip-core-operate](https://github.com/xmip-io/xmip-core-operate),
 referenced by project path inside the composed estate, and through nothing
-else. No `PackageReference` to an Xmip package, no binding of the header's
+else. No `PackageReference` to a Xmip package, no binding of the header's
 own, no `unsafe`, and no Rust. The `.csproj` carries the two references
 commented out; uncomment them once the repository is mounted at
 `module/<provider>/operation/<leaf>` (ADR-0014, amendment of 2026-09-09;

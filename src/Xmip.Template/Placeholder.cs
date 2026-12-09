@@ -1,7 +1,7 @@
 namespace Xmip.Template;
 
 /// <summary>
-/// Entry point for an Xmip .NET component.
+/// Entry point for a Xmip .NET component.
 /// </summary>
 /// <remarks>
 /// Replace this file only after the repository responsibility, public contracts
