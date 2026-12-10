@@ -60,16 +60,16 @@ accepted architecture.
 
 ## Toolchain
 
-`global.json` pins the SDK for the whole estate, including the preview build
-number. Do not change it here — raising it is one deliberate change across every
-repository.
-
-`Directory.Build.props` holds the target framework, nullability, analysis level
-— `preview-all`, every analyzer rule at the preview level — and
-warnings-as-errors. `.editorconfig` turns three style rules off, each with its
-reason: IDE0058 (a discarded result is the intent), IDE0022 and IDE0061 (methods
-and local functions are block-bodied). A project sets only what is specific to
-itself.
+The build settings are the estate's, at its root, once for every .NET
+project (`doc/governance/dotnet-style.md`, section 3), so this repository
+holds none of its own. `global.json` pins the SDK; `nuget.config` names
+nuget.org alone; `Directory.Build.props` holds the target framework,
+nullability, analysis level — `latest-all`, every analyzer and style
+rule — warnings-as-errors and the license; `Directory.Packages.props`
+holds every package's version; `.globalconfig` holds the analyzer rules, each
+it turns off with its reason. This repository's `.editorconfig` sets its
+files' layout only. A project sets only what is specific to itself, and a
+package reference names no version.
 
 ## Shared governance
 

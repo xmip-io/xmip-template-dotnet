@@ -1,9 +1,10 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <!--
-    Target framework, nullability, analysis level and warnings-as-errors all
-    come from Directory.Build.props. Only what is specific to this project
-    belongs here.
+    Target framework, nullability, analysis level, warnings-as-errors and
+    every package's version come from the estate root's build settings
+    (doc/governance/dotnet-style.md, section 3). Only what is specific to this
+    project belongs here.
   -->
 
   <PropertyGroup>
@@ -22,7 +23,8 @@
 
     <ItemGroup>
       <ProjectReference Include="..\..\..\..\..\foundation\abi\dotnet\Xmip.Abi\Xmip.Abi.csproj" />
-      <ProjectReference Include="..\..\..\..\..\core\operation\operate\dotnet\Xmip.Surface\Xmip.Surface.csproj" />
+      <ProjectReference
+        Include="..\..\..\..\..\core\operation\operate\dotnet\Xmip.Surface\Xmip.Surface.csproj" />
     </ItemGroup>
   -->
 
