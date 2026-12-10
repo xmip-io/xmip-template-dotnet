@@ -22,8 +22,8 @@ own.
    its responsibility, its public contracts and what it does not do; its
    classification, maturity, owning capability and dependencies are
    `architecture.toml`'s, declared in item 2.
-6. Keep the full GNU Affero General Public License (AGPL-3.0) in `LICENSE`
-   and the `PackageLicenseExpression` in `Directory.Build.props`.
+6. Keep the full GNU Affero General Public License (AGPL-3.0) in `LICENSE`;
+   the `PackageLicenseExpression` is the estate root's `Directory.Build.props`.
 7. Add verification that proves the repository's accepted responsibility and
    contracts.
 8. Inherit the shared governance defaults as `README.md`, *Shared governance*,
@@ -31,8 +31,10 @@ own.
 9. Decide explicitly whether automatic verification triggers are enabled; the
    workflow is manual-only as generated (`README.md`, *Verification*), and
    `automaticVerification` in `architecture.toml` is the estate's default.
-10. Leave `global.json` alone. It is the estate's SDK, not this repository's
-    preference.
+10. Add no build settings file: no `global.json`, `nuget.config`,
+    `Directory.Build.props`, `Directory.Packages.props` or `.globalconfig`.
+    They are the estate's, at its root, not this repository's preference
+    (`doc/governance/dotnet-style.md`, section 3).
 11. Remove this setup file after every item is complete.
 
 ## Reaching Xmip
